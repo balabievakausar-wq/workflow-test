@@ -1,0 +1,15 @@
+name: Checkout and List Files
+
+on:
+  push:
+
+jobs:
+  checkout_job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v3
+
+      - name: Show repo file list
+        run: ls -la
